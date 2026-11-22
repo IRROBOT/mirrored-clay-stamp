@@ -56,6 +56,8 @@ Use File → Export STL. All visible models should show 1. Choose Download in br
 
 Original tutorial by the Reactor 3D Team: [Design a 3D Printed Clay Stamp With Mirrored Text](https://reactor3d.xyz/en/tutorials/3d-printed-stamp-mirrored-text).
 
+Explore more modeling tools and tutorials on the [Reactor 3D homepage](https://reactor3d.xyz/).
+
 AI disclosure: An AI assistant adapted this article from the published Reactor 3D Team tutorial and its original modeling screenshots.
 
 [Official STL download](https://api.reactor3d.xyz/tutorials/en/3d-printed-stamp-mirrored-text/resources/41bce68c-fb67-45eb-96b1-df5ce6adc3d2/download)
